@@ -1,0 +1,15 @@
+# Binarios y objetos
+bin/
+obj/
+Migrations/
+
+# Archivos de usuario de VS
+.vs/
+*.user
+*.suo
+
+# Archivos de configuración local
+appsettings.Development.json
+
+# Archivos de Docker (opcional, si quieres subirlos sí, pero no los binarios)
+# No es necesario ignorar Dockerfile o docker-compose.yml
